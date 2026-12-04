@@ -75,7 +75,9 @@
   68336,
   68505,
   68516,
-  68562
+  68562,
+  68569,
+  68588
  ],
  "signatures": [
   "2026-10-20|Univerce|L1X0|pizzangry|Arianne",
@@ -127,7 +129,9 @@
   "2026-11-28|Dalinar765|VampireDiaries|bugzbugs|VitorCarvalho01",
   "2026-11-29|optivial|HouseOfManaMTG|frekinsmart|TheWitchKling",
   "2026-11-30|Zonda|Triskaidekaphile|SpockVidaLoka|Skeptic2304",
-  "2026-12-03|manohito|Mindartis|equinto|Cake363"
+  "2026-12-03|manohito|Mindartis|equinto|Cake363",
+  "2026-12-03|morris|duanceyao|yolad|mysteryman21",
+  "2026-12-04|_EzMud1|Venom01|bananadisaster|Evariel"
  ],
  "pending_metagame": false
 }
